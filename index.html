@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İnovasyon ile Geleceği Şekillendirmek · Atölye Kılavuzu | Garanti BBVA × MCT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#004481; --green:#00A651; --orange:#F47B20; --purple:#7B3F99;
+  --red:#C0392B; --ink:#1B2A3A; --muted:#5B6B7B;
+  --bg:#FFFFFF; --soft:#F4F7FA; --line:#D8E1EA;
+  --serif:'Source Serif 4', Cambria, Georgia, serif;
+  --sans:'Lato', Calibri, 'Segoe UI', sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--sans); color:var(--ink); background:var(--bg); line-height:1.55;}
+
+/* ---------- header ---------- */
+header.top{
+  position:sticky; top:0; z-index:50; background:var(--bg);
+  border-bottom:3px solid var(--navy);
+  display:flex; align-items:center; gap:14px; padding:10px 18px;
+}
+.brand{display:flex; align-items:center; gap:10px; font-weight:900;}
+.brand .mct{color:#8E1B2E; font-size:15px;}
+.brand .sep{color:var(--line);}
+.brand .gbbva{color:var(--navy); font-size:15px;}
+.brand .gbbva .leaf{color:var(--green);}
+header.top .spacer{flex:1;}
+button.icon-btn{
+  border:1.5px solid var(--line); background:var(--bg); color:var(--navy);
+  border-radius:8px; padding:7px 12px; font-family:var(--sans); font-weight:700;
+  cursor:pointer; font-size:13px;
+}
+button.icon-btn:hover{border-color:var(--navy);}
+#hamburger{display:none;}
+
+/* ---------- layout ---------- */
+.wrap{display:flex; max-width:1280px; margin:0 auto;}
+nav.side{
+  width:270px; flex-shrink:0; padding:22px 14px 60px;
+  border-right:1px solid var(--line);
+  position:sticky; top:56px; height:calc(100vh - 56px); overflow-y:auto;
+}
+nav.side .nav-group{font-size:11px; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--muted); font-weight:900; margin:18px 8px 6px;}
+nav.side a{
+  display:flex; align-items:center; gap:8px; padding:8px 10px; border-radius:8px;
+  color:var(--ink); text-decoration:none; font-size:13.5px; font-weight:700;
+}
+nav.side a .dot{width:8px; height:8px; border-radius:50%; flex-shrink:0;}
+nav.side a:hover{background:var(--soft);}
+nav.side a.active{background:var(--navy); color:#fff;}
+main{flex:1; min-width:0; padding:0 34px 90px;}
+
+/* ---------- hero ---------- */
+.hero{padding:48px 0 34px; border-bottom:1px solid var(--line);}
+.hero .eyebrow{font-size:12px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--green); font-weight:900;}
+.hero h1{font-family:var(--serif); font-size:clamp(28px,4vw,44px); color:var(--navy);
+  line-height:1.12; margin:10px 0 12px;}
+.hero p.sub{font-size:16px; color:var(--muted); max-width:640px;}
+.hero .mandate{
+  display:flex; flex-wrap:wrap; gap:10px; margin-top:20px;
+}
+.hero .mandate span{
+  background:var(--navy); color:#fff; border-radius:999px; padding:7px 16px;
+  font-size:13px; font-weight:900; letter-spacing:.02em;
+}
+.hero .mandate span.alt{background:var(--green);}
+.chain{
+  margin-top:26px; display:flex; align-items:center; gap:0; flex-wrap:wrap;
+}
+.chain .link{
+  font-family:var(--serif); font-weight:700; font-size:clamp(15px,2vw,21px);
+  padding:8px 16px; border-radius:10px; color:#fff;
+}
+.chain .arrow{color:var(--muted); font-size:20px; padding:0 8px; font-weight:900;}
+.c-red{background:var(--red);} .c-orange{background:var(--orange);}
+.c-green{background:var(--green);} .c-navy{background:var(--navy);}
+
+/* ---------- sections ---------- */
+section{padding:44px 0 8px; scroll-margin-top:80px;}
+.kicker{font-size:11.5px; letter-spacing:.15em; text-transform:uppercase;
+  font-weight:900; margin-bottom:6px;}
+h2{font-family:var(--serif); color:var(--navy); font-size:clamp(22px,3vw,30px); margin-bottom:8px;}
+h3{font-family:var(--serif); color:var(--navy); font-size:19px; margin-bottom:6px;}
+p.lede{color:var(--muted); font-size:15px; max-width:720px; margin-bottom:18px;}
+
+/* module cards */
+.modgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; margin:20px 0;}
+.mod{
+  border:1.5px solid var(--line); border-radius:14px; padding:18px 18px 16px;
+  border-top:6px solid var(--navy); background:var(--bg);
+}
+.mod.m1{border-top-color:var(--navy);} .mod.m2{border-top-color:var(--green);}
+.mod.m3{border-top-color:var(--orange);} .mod.m4{border-top-color:var(--purple);}
+.mod .num{font-family:var(--serif); font-size:13px; font-weight:700; color:var(--muted);}
+.mod h3{margin:4px 0 8px; font-size:17.5px;}
+.mod ul{list-style:none; margin-top:4px;}
+.mod li{font-size:13.5px; padding:3px 0 3px 16px; position:relative; color:var(--ink);}
+.mod li::before{content:""; position:absolute; left:0; top:10px; width:7px; height:7px; border-radius:2px;}
+.mod.m1 li::before{background:var(--navy);} .mod.m2 li::before{background:var(--green);}
+.mod.m3 li::before{background:var(--orange);} .mod.m4 li::before{background:var(--purple);}
+.mod .takeaway{margin-top:12px; font-size:13px; font-weight:700; color:var(--navy);
+  border-top:1px dashed var(--line); padding-top:10px;}
+
+/* cephe strip */
+.cephe{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin:16px 0 4px;}
+.cephe .c{border-radius:12px; padding:14px; color:#fff;}
+.cephe .c b{display:block; font-size:15px;}
+.cephe .c small{opacity:.85; font-size:12px; font-style:italic;}
+.cephe .c p{font-size:13px; margin-top:6px;}
+
+/* rules */
+.rules{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:16px 0;}
+.rule{border:1.5px solid var(--line); border-left:6px solid var(--navy); border-radius:12px; padding:14px 16px;}
+.rule.r1{border-left-color:var(--red);} .rule.r2{border-left-color:var(--navy);}
+.rule.r3{border-left-color:var(--green);} .rule.r4{border-left-color:var(--orange);}
+.rule b{display:block; margin-bottom:4px; font-size:14.5px;}
+.rule p{font-size:13.5px; color:var(--muted);}
+
+/* timeline */
+.flow{margin:18px 0; border:1.5px solid var(--line); border-radius:14px; overflow:hidden;}
+.flow .row{display:flex; align-items:stretch; border-bottom:1px solid var(--line);}
+.flow .row:last-child{border-bottom:none;}
+.flow .t{width:86px; flex-shrink:0; display:flex; align-items:center; justify-content:center;
+  color:#fff; font-weight:900; font-size:13.5px;}
+.flow .d{padding:12px 16px; flex:1;}
+.flow .d b{font-size:14.5px; color:var(--navy);}
+.flow .d span{font-size:13px; color:var(--muted); display:block;}
+.flow .tag{align-self:center; margin-right:14px; font-size:11px; font-weight:900;
+  letter-spacing:.08em; padding:4px 10px; border-radius:999px; border:1.5px solid var(--line);
+  color:var(--muted); white-space:nowrap;}
+
+/* roles */
+.roles{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; margin:16px 0;}
+.role{border:1.5px solid var(--line); border-radius:12px; padding:14px;}
+.role .rt{font-size:11px; font-weight:900; letter-spacing:.1em; text-transform:uppercase;}
+.role b{font-family:var(--serif); font-size:16px; color:var(--navy); display:block; margin:2px 0 6px;}
+.role p{font-size:13px; color:var(--muted);}
+.role .faz{margin-top:10px; display:inline-block; font-size:11.5px; font-weight:900;
+  color:#fff; border-radius:6px; padding:4px 10px;}
+
+/* phase blocks with prompts */
+.phase{border:1.5px solid var(--line); border-radius:16px; margin:26px 0; overflow:hidden;}
+.phase .ph-head{padding:16px 20px; color:#fff; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;}
+.phase .ph-head .fz{font-size:11.5px; font-weight:900; letter-spacing:.12em; background:rgba(255,255,255,.22);
+  padding:4px 10px; border-radius:999px;}
+.phase .ph-head h3{color:#fff; font-size:19px; margin:0;}
+.phase .ph-body{padding:18px 20px; display:grid; grid-template-columns:1fr 1.25fr; gap:20px;}
+.phase .steps li{font-size:13.5px; margin-bottom:9px; padding-left:26px; position:relative; list-style:none;}
+.phase .steps li .n{position:absolute; left:0; top:1px; width:19px; height:19px; border-radius:50%;
+  color:#fff; font-size:11.5px; font-weight:900; display:flex; align-items:center; justify-content:center;}
+.phase .note{font-size:12.5px; font-style:italic; color:var(--muted); margin-top:10px;}
+.promptbox{border:1.5px solid var(--line); border-radius:12px; background:var(--soft); position:relative;}
+.promptbox .pb-top{display:flex; align-items:center; justify-content:space-between;
+  padding:10px 14px; border-bottom:1px solid var(--line);}
+.promptbox .pb-top b{font-size:12px; letter-spacing:.1em; color:var(--navy); font-weight:900;}
+.copybtn{
+  background:var(--navy); color:#fff; border:none; border-radius:8px; padding:7px 14px;
+  font-family:var(--sans); font-weight:900; font-size:12.5px; cursor:pointer;
+}
+.copybtn:hover{background:#003668;}
+.copybtn.copied{background:var(--green);}
+.promptbox pre{
+  padding:14px 16px; white-space:pre-wrap; font-family:var(--sans); font-size:12.8px;
+  line-height:1.6; color:var(--ink); max-height:340px; overflow-y:auto;
+}
+.fill-hint{font-size:12px; color:var(--muted); padding:0 16px 12px;}
+.fill-hint b{color:var(--red);}
+
+/* manifesto */
+.grouptabs{display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 14px;}
+.grouptabs button{
+  border:1.5px solid var(--line); background:var(--bg); border-radius:999px;
+  padding:9px 20px; font-family:var(--sans); font-weight:900; font-size:13.5px;
+  color:var(--navy); cursor:pointer;
+}
+.grouptabs button.on{background:var(--navy); color:#fff; border-color:var(--navy);}
+.grouptabs button.summary-tab.on{background:var(--green); border-color:var(--green);}
+.mpanel{border:1.5px solid var(--line); border-radius:16px; padding:22px;}
+.mpanel .members{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; margin:10px 0 4px;}
+.mpanel .members input{width:100%;}
+label.f{display:block; font-size:12px; font-weight:900; letter-spacing:.08em;
+  text-transform:uppercase; margin:18px 0 6px;}
+label.f .hint{display:block; text-transform:none; letter-spacing:0; font-weight:400;
+  font-style:italic; color:var(--muted); font-size:12px; margin-top:2px;}
+input[type=text], textarea{
+  font-family:var(--sans); font-size:14px; color:var(--ink);
+  border:1.5px solid var(--line); border-radius:10px; padding:10px 12px; width:100%;
+  background:var(--bg);
+}
+input[type=text]:focus, textarea:focus{outline:2px solid var(--navy); border-color:var(--navy);}
+textarea{resize:vertical; min-height:64px;}
+.sentence{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;
+  font-family:var(--serif); font-size:16px; color:var(--ink);}
+.sentence input{flex:1; min-width:220px; font-family:var(--sans);}
+.mrow{border-left:6px solid var(--line); padding:2px 0 2px 16px; margin:20px 0;}
+.mrow.b1{border-left-color:var(--red);} .mrow.b2{border-left-color:var(--green);}
+.mrow.b3{border-left-color:var(--navy);} .mrow.b4{border-left-color:var(--orange);}
+.mrow .tag{font-size:11px; font-weight:900; letter-spacing:.12em; color:#fff;
+  border-radius:6px; padding:3px 10px; display:inline-block; margin-bottom:8px;}
+.mrow.b1 .tag{background:var(--red);} .mrow.b2 .tag{background:var(--green);}
+.mrow.b3 .tag{background:var(--navy);} .mrow.b4 .tag{background:var(--orange);}
+.mrow .src{font-size:12px; color:var(--muted); font-style:italic; margin-top:6px;}
+.savebar{display:flex; gap:10px; flex-wrap:wrap; margin-top:22px; align-items:center;}
+.btn{
+  border:none; border-radius:10px; padding:11px 20px; font-family:var(--sans);
+  font-weight:900; font-size:14px; cursor:pointer; color:#fff; background:var(--navy);
+}
+.btn.green{background:var(--green);} .btn.ghost{background:var(--bg); color:var(--navy); border:1.5px solid var(--navy);}
+.btn.warn{background:var(--bg); color:var(--red); border:1.5px solid var(--red);}
+.status{font-size:13px; font-weight:700; color:var(--green);}
+.rulestrip{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px;}
+.rulestrip span{font-size:12px; font-weight:900; border:1.5px solid var(--line);
+  border-radius:999px; padding:5px 12px; color:var(--muted);}
+.kalibre{background:var(--soft); border:1.5px dashed var(--navy); border-radius:12px;
+  padding:14px 16px; margin-top:20px;}
+.kalibre b{color:var(--navy); font-size:14px;}
+.kalibre p{font-size:12.5px; color:var(--muted); margin:4px 0 8px;}
+
+/* summary view */
+.sum-card{border:1.5px solid var(--line); border-radius:14px; padding:18px; margin-bottom:16px;}
+.sum-card h3{display:flex; align-items:center; gap:10px;}
+.sum-card .badge{font-size:11px; color:#fff; background:var(--navy); border-radius:6px; padding:3px 10px;}
+.sum-card .line{font-family:var(--serif); font-size:15.5px; margin:8px 0;}
+.sum-card .line b{color:var(--navy);}
+.sum-card .empty{color:var(--muted); font-style:italic;}
+.sum-card .mem{font-size:12.5px; color:var(--muted);}
+
+.footer{border-top:1px solid var(--line); margin-top:50px; padding:22px 0 10px;
+  font-size:12.5px; color:var(--muted);}
+
+/* toast */
+#toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(80px);
+  background:var(--navy); color:#fff; font-weight:900; font-size:13.5px;
+  padding:12px 22px; border-radius:999px; transition:transform .25s; z-index:99;}
+#toast.show{transform:translateX(-50%) translateY(0);}
+
+/* responsive */
+@media (max-width:900px){
+  nav.side{position:fixed; left:0; top:56px; background:var(--bg); z-index:60;
+    transform:translateX(-105%); transition:transform .25s; box-shadow:4px 0 20px rgba(0,0,0,.08);}
+  nav.side.open{transform:translateX(0);}
+  #hamburger{display:inline-block;}
+  main{padding:0 18px 70px;}
+  .phase .ph-body{grid-template-columns:1fr;}
+}
+@media print{
+  header.top, nav.side, .savebar, .copybtn, #toast, .grouptabs{display:none !important;}
+  main{padding:0;}
+  .phase, .mpanel, .mod, .sum-card{break-inside:avoid;}
+  body{font-size:12px;}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <button class="icon-btn" id="hamburger" aria-label="Menü">☰</button>
+  <div class="brand">
+    <span class="mct">MCT</span><span class="sep">·</span>
+    <span class="gbbva"><span class="leaf">✤</span> Kampüs Garanti BBVA</span>
+  </div>
+  <div class="spacer"></div>
+  <button class="icon-btn" onclick="window.print()">⎙ Yazdır / PDF</button>
+</header>
+
+<div class="wrap">
+<nav class="side" id="sidenav">
+  <div class="nav-group">Program</div>
+  <a href="#hero"><span class="dot" style="background:var(--navy)"></span>Genel Bakış</a>
+  <a href="#moduller"><span class="dot" style="background:var(--green)"></span>4 Modül Özeti</a>
+  <a href="#cepheler"><span class="dot" style="background:var(--purple)"></span>Dört Cephe</a>
+  <div class="nav-group">CEO Mandatı Atölyesi</div>
+  <a href="#kurallar"><span class="dot" style="background:var(--red)"></span>Dört Oyun Kuralı</a>
+  <a href="#akis"><span class="dot" style="background:var(--navy)"></span>90 Dakikalık Akış</a>
+  <a href="#roller"><span class="dot" style="background:var(--orange)"></span>Masadaki 5 Yüz</a>
+  <a href="#faz1"><span class="dot" style="background:var(--navy)"></span>Faz 1 · Fırsat Avı</a>
+  <a href="#faz2"><span class="dot" style="background:var(--green)"></span>Faz 2 · Fikir Üretme</a>
+  <a href="#faz3"><span class="dot" style="background:var(--red)"></span>Opsiyonel · Pre-Mortem</a>
+  <a href="#faz4"><span class="dot" style="background:var(--purple)"></span>Faz 3 · Yönetici Özeti</a>
+  <a href="#arena"><span class="dot" style="background:var(--orange)"></span>Arena</a>
+  <div class="nav-group">Kapanış</div>
+  <a href="#manifesto"><span class="dot" style="background:var(--green)"></span>M4 · Manifesto Egzersizi</a>
+</nav>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<div class="hero" id="hero">
+  <div class="eyebrow">Garanti BBVA Kampüs × MCT · Deneyimli Lider Programı</div>
+  <h1>İnovasyon ile Geleceği Şekillendirmek</h1>
+  <p class="sub">Garanti BBVA'nın en büyük rekabet avantajı, henüz keşfedilmemiş fikirlerinizde saklı. Bu kılavuz, günün dört modülünü özetler; CEO Mandatı Atölyesi'nde her fazın promptunu tek dokunuşla kopyalamanızı ve kapanışta grup manifestonuzu yazmanızı sağlar.</p>
+  <div class="mandate">
+    <span>⏱ 12 Hafta</span>
+    <span>$ 50.000</span>
+    <span>⚖ Risk-Averse Mandat</span>
+    <span class="alt">Kendi yetki alanında pilot</span>
+  </div>
+  <div class="chain" aria-label="Zincir">
+    <span class="link c-red">BIRAK</span><span class="arrow">→</span>
+    <span class="link c-orange">KALDIRAÇ</span><span class="arrow">→</span>
+    <span class="link c-green">SÜRÜCÜ</span><span class="arrow">→</span>
+    <span class="link c-navy">SONUÇ</span>
+  </div>
+</div>
+
+<!-- ============ MODULES ============ -->
+<section id="moduller">
+  <div class="kicker" style="color:var(--green)">Günün Haritası</div>
+  <h2>4 Modül Özeti</h2>
+  <p class="lede">İnovasyon bir proje değil, bir işletim sistemidir. Gün, dört modülde bu sistemi kurar: önce ortamı okur, sonra ortak dili, sonra atölyede zinciri kurar, en sonunda kurum cümlesine yükseltir.</p>
+  <div class="modgrid">
+    <div class="mod m1">
+      <div class="num">MODÜL 1</div>
+      <h3>Yeni Gerçeklik</h3>
+      <ul>
+        <li>VUCA bitti — yeni işletim sistemi <b>BANI</b>: Kırılgan · Kaygılı · Doğrusal Değil · Kavranamaz.</li>
+        <li>4 eş zamanlı baskı: Fintech Rekabeti, AI Sıçraması, Müşteri Beklentisi, Marj Baskısı.</li>
+        <li>2030–2035'i şekillendiren 7 trend; gelir modeli veri + platform + abonelik + deneyime kayıyor.</li>
+        <li>Şube kapanmıyor — en kırılgan müşteri şubeye geliyor: duygusal aracılık.</li>
+      </ul>
+      <div class="takeaway">Tek cephede zafer yetmez; cepheler birbirini besliyor — bütüncül yanıt gerekir.</div>
+    </div>
+    <div class="mod m2">
+      <div class="num">MODÜL 2</div>
+      <h3>Ortak İnovasyon Dili</h3>
+      <ul>
+        <li><b>İcat × Ticarileştirme = İnovasyon</b> — sıfırla çarpılan her harika fikir sıfır değer üretir.</li>
+        <li>Formül: Girişimci Zihniyet × İnovasyon Çeşitleri × Kolektif Zekâ × Paydaş Ekosistemi.</li>
+        <li>İnovasyonun 10 Yüzü (Tom Kelley): öğrenen, organize eden ve yapıcı roller dengesi.</li>
+        <li>Vakalar: DBS (kazandı), Marcus (kaybetti), JPM vs BofA (ikisi de kazanıyor — mandat kararı).</li>
+      </ul>
+      <div class="takeaway">İnovasyonun eksikliği fikir eksikliğinden değil, rol dengesizliğinden kaynaklanır.</div>
+    </div>
+    <div class="mod m3">
+      <div class="num">MODÜL 3</div>
+      <h3>CEO Mandatı Atölyesi</h3>
+      <ul>
+        <li>DBS'in 5 günlük ritüelinin 90 dakikaya sıkıştırılmış hali: Harita → Karar → Aksiyon.</li>
+        <li>Zincir: <b>BIRAK → KALDIRAÇ → SÜRÜCÜ → SONUÇ</b> — rutini YZ'ye devret, kazanılan saati müşteri yolculuğuna yatır.</li>
+        <li>YZ üretir, ekip seçer; karar oylamada alınır, ertelenmez ("Bekleme = Ölüm").</li>
+        <li>Pre-Mortem ile fikri şimdi kır ki sahada kırılmasın.</li>
+      </ul>
+      <div class="takeaway">Mandatınız kısıt değil, stratejinizdir: kendi zemininizde, küçük pilotla, ölçerek kazanın.</div>
+    </div>
+    <div class="mod m4">
+      <div class="num">MODÜL 4</div>
+      <h3>Garanti BBVA İnovasyon Manifestosu</h3>
+      <ul>
+        <li>Manifesto yazılmaz — atölyede kurduğunuz zincirden damıtılır.</li>
+        <li>3 cümle: <b>Bırakıyoruz · Benimsiyoruz · Ölçeceğiz</b>.</li>
+        <li>Kalibre soru: "Bu cümleyi 45 gün sonra nasıl test ederiz?" — cevabı yoksa klişedir.</li>
+        <li>Kohort çıktıları birleşerek kümülatif kurum manifestosunu oluşturur.</li>
+      </ul>
+      <div class="takeaway">Spesifik · Gözlenebilir · Garanti BBVA'ya özgü · Klişe yok.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CEPHELER ============ -->
+<section id="cepheler">
+  <div class="kicker" style="color:var(--purple)">Modül 1 Hatırlatması</div>
+  <h2>Bankacılığı Dönüştüren Dört Cephe</h2>
+  <p class="lede">Atölyede kuracağınız zincir bu dört cepheden en az birine dokunmalı. AI Sıçraması cephesi zincirin sol tarafında: rutini YZ'ye devretmek, o cepheyi tehditten fırsata çevirmektir.</p>
+  <div class="cephe">
+    <div class="c" style="background:var(--green)"><b>1 · Fintech Rekabeti</b><small>BANI · Non-linear</small><p>Oyun alanı genişledi: banka–platform–neobank–techfin ekseni.</p></div>
+    <div class="c" style="background:var(--navy)"><b>2 · AI Sıçraması</b><small>BANI · Incomprehensible</small><p>Pilot dönemi bitti — asıl risk yatırım yapmamak değil, pilot kalmak.</p></div>
+    <div class="c" style="background:var(--purple)"><b>3 · Müşteri Beklentisi</b><small>BANI · Anxious</small><p>Sadakat artık koşullu; kuşağa göre kanal, deneyim ve mesaj gerekiyor.</p></div>
+    <div class="c" style="background:var(--orange)"><b>4 · Marj Baskısı</b><small>BANI · Brittle</small><p>Faiz marjı sıkışıyor; ücret + danışmanlık + platform geliri dirençli kılar.</p></div>
+  </div>
+</section>
+
+<!-- ============ KURALLAR ============ -->
+<section id="kurallar">
+  <div class="kicker" style="color:var(--red)">Başlamadan Önce</div>
+  <h2>Dört Oyun Kuralı</h2>
+  <div class="rules">
+    <div class="rule r1"><b>🛡 KVKK Kırmızı Çizgisi</b><p>YZ'ye gerçek müşteri adı, TCKN, hesap veya portföy verisi girilmez. Sadece anonim tarif: "portföyümde konut kredili ~40 müşteri var" gibi.</p></div>
+    <div class="rule r2"><b>📱 Bir Telefon / Bir PC · Kurumsal YZ Operatörü</b><p>Her grupta tek cihaz, tek sohbet. Operatör her fazda değişir. Diğerleri karar vericidir — YZ çıktısını yorumlarız, son karar bizde.</p></div>
+    <div class="rule r3"><b>🔑 Kendi Yetki Alanı</b><p>Fikirler onay gerektirmeden bu hafta başlatılabilir olmalı. Büyük bahis yok — küçük pilot, ölçerek büyüme.</p></div>
+    <div class="rule r4"><b>🗂 Yedek Plan</b><p>Bağlantı aksarsa masadaki basılı prompt kartlarıyla aynı adımlar YZ'siz yürür. Akış durmaz, sadece yavaşlar.</p></div>
+  </div>
+  <div class="rulestrip">
+    <span>Toplam sınıf: max 20 kişi</span>
+    <span>4 grup</span>
+    <span>Her grupta max 5 kişi</span>
+    <span>4 kişilik grupta Antropolog + Mücadeleci birleşir</span>
+  </div>
+</section>
+
+<!-- ============ AKIŞ ============ -->
+<section id="akis">
+  <div class="kicker" style="color:var(--navy)">Atölye Akışı · DBS Ritüeli</div>
+  <h2>90 Dakika = DBS Ritüelinin Sıkıştırılmış Hali</h2>
+  <p class="lede">DBS'te 5 gün: Gün 1-2 Harita · Gün 3 Karar ("Bekleme = Ölüm") · Gün 4-5 Aksiyon. Bizde: aynı disiplin, 90 dakika. Yönetici rolü de DBS'ten — kolaylaştırıcı kararı asla erteletmez.</p>
+  <div class="flow">
+    <div class="row"><div class="t" style="background:#5B6B7B">0–8'</div><div class="d"><b>Brifing</b><span>Üç vaka, mandat, kurallar, roller</span></div><span class="tag">GİRİŞ</span></div>
+    <div class="row"><div class="t" style="background:var(--navy)">8–20'</div><div class="d"><b>FAZ 1: Fırsat Avı</b><span>Antropolog gözüyle BIRAK'ı yazın; kaldıraç zincirini kurun</span></div><span class="tag">HARİTA</span></div>
+    <div class="row"><div class="t" style="background:var(--green)">20–42'</div><div class="d"><b>FAZ 2: Fikir Üretme</b><span>YZ üretir, grup seçer — karar oylamada alınır, ertelenmez</span></div><span class="tag">HARİTA → KARAR</span></div>
+    <div class="row"><div class="t" style="background:var(--red)">42–57'</div><div class="d"><b>Opsiyonel (Zaman Yeter ise): Pre-Mortem</b><span>Kararı vermeden test et: kaldıracı kır, önlemle güçlendir</span></div><span class="tag">KARAR</span></div>
+    <div class="row"><div class="t" style="background:var(--purple)">57–72'</div><div class="d"><b>FAZ 3: Yönetici Özeti</b><span>Plan, sorumluluk, sürücü + sonuç metriği</span></div><span class="tag">AKSİYON</span></div>
+    <div class="row"><div class="t" style="background:var(--orange)">72–90'</div><div class="d"><b>Arena</b><span>2 dk ikna + zor soru + pazartesi başlangıcı</span></div><span class="tag">AKSİYON</span></div>
+  </div>
+</section>
+
+<!-- ============ ROLLER ============ -->
+<section id="roller">
+  <div class="kicker" style="color:var(--orange)">Roller · İnovasyonun 10 Yüzü</div>
+  <h2>Masadaki 5 Yüz — Herkesin Bir Sahnesi Var</h2>
+  <p class="lede">Sabahki 3 cümle seçiminize göre dağılın. Rol, o fazın sahibidir — diğerleri katkı verir, rol karar anını yönetir. YZ Operatörü telefonu her fazda o fazın rol sahibine devreder.</p>
+  <div class="roles">
+    <div class="role"><span class="rt" style="color:var(--navy)">Öğrenen</span><b>🔍 Antropolog</b><p>Kendi haftanızı yargılamadan gözlemler; ekibin zamanının nereye aktığını bulur — BIRAK'ı o yazdırır.</p><span class="faz" style="background:var(--navy)">FAZ 1 · Fırsat Avı</span></div>
+    <div class="role"><span class="rt" style="color:var(--navy)">Öğrenen</span><b>🌉 Çaprazlayıcı</b><p>Sektör dışı çözümleri şubeye bağlar; bu fazda YZ Operatörü odur — Trisociation çıktısını o yorumlatır.</p><span class="faz" style="background:var(--green)">FAZ 2 · Fikir Üretme</span></div>
+    <div class="role"><span class="rt" style="color:var(--orange)">Organize Eden</span><b>🧭 Yönetmen</b><p>Elmas filtresi oylamasını yönetir, kararı erteletmez ("Bekleme = Ölüm") — tek konseptle çıkılmasını sağlar.</p><span class="faz" style="background:var(--orange)">FAZ 2 · Elmas Filtresi</span></div>
+    <div class="role"><span class="rt" style="color:var(--orange)">Organize Eden</span><b>🛡 Mücadeleci</b><p>Pre-Mortem'de risklere yüzleşir; "bizde de olur mu?" oylamasını yürütür, önlemleri sahiplendirir.</p><span class="faz" style="background:var(--red)">OPSİYONEL · Pre-Mortem</span></div>
+    <div class="role"><span class="rt" style="color:var(--green)">Yapıcı</span><b>💬 Hikayeci</b><p>Yönetici Özeti'ni yazdırır ve Arena'da 2 dakikada anlatır — veriyi ikna eden hikayeye çevirir.</p><span class="faz" style="background:var(--purple)">FAZ 3 + ARENA · Özet</span></div>
+  </div>
+</section>
+
+<!-- ============ FAZ 1 ============ -->
+<div class="phase" id="faz1">
+  <div class="ph-head" style="background:var(--navy)">
+    <span class="fz">FAZ 1 · 8–20'</span><h3>Fırsat Avı — BIRAK'ı Siz Yazın, Geleceğin İhtiyacını Bugünden Yakalayın</h3>
+  </div>
+  <div class="ph-body">
+    <div>
+      <ul class="steps">
+        <li><span class="n" style="background:var(--navy)">1</span>Antropolog görevi — kendi haftanızı yargılamadan gözlemleyin. İlk 3 dk sessiz ve bireysel: <i>"Haftada ___ saatimi alan ___________ işini bırakıyorum."</i></li>
+        <li><span class="n" style="background:var(--navy)">2</span><b>Turnike sorusu:</b> "Bu bırakışı pazartesi, kimseden izin almadan başlatabilir miyim?" Hayır ise → Otomasyon Talebi notuna yaz, başka BIRAK seç.</li>
+        <li><span class="n" style="background:var(--navy)">3</span><b>KALDIRAÇ = yolculuk anı + gelecek sinyali.</b> Zincir şu iki kaynaktan birine dayanmalı: ① bugünkü müşteri sürtünmesi ② dijital dünyada henüz ifade edilmemiş gelecek ihtiyacı.</li>
+        <li><span class="n" style="background:var(--navy)">4</span>Seçtiğiniz anı; <b>gözlem → gizli ihtiyaç → gelecek sinyali → yeni bankacılık nesnesi → sıçrama → sürücü → 12. hafta sonucu</b> zinciriyle radikal konsepte dönüştürün.</li>
+      </ul>
+      <p class="note">Örn. rapor biçimlendirme · e-posta taslağı · toplantı özeti · rakip taraması. YZ sıçraması: rutini devret, müşterinin karar/güven yükünü azalt. Destek promptu sağda.</p>
+    </div>
+    <div class="promptbox">
+      <div class="pb-top"><b>DESTEK PROMPTU · VERİMLİLİK VE SIÇRAMA KOÇU</b><button class="copybtn" data-copy="p1">⧉ Kopyala</button></div>
+      <pre id="p1">Rol ve bağlam
+Sen; IDEO'nun Antropolog, Çaprazlayıcı ve Deneyci yüzlerini birleştiren, bankacılıkta kategori icat eden radikal ürün vizyonu koçusun. Müşteriyi yargılamadan gözlemler; globalde kanıtlanmış, derin müşteri deneyimlerinden ilham alır; bankacılık dışı sektörlerin çalışma mantığını finansal hayata uyarlarsın.
+Ben Türkiye'de bir banka şube müdürüyüm. Gerçek müşteri verisi paylaşmıyorum. Haftalık iş dağılımımı Türkiye'deki tipik bir banka şube müdürü gibi varsay.
+
+Görev
+Önce, haftada zaman alan ve pazartesi günü kimseden izin istemeden bırakılabilecek bir rutini seç:
+"Haftada _ saatimi alan _______ işini bırakıyorum."
+Bu süreyi mevcut bankacılık yolculuğunu hızlandırmak, dijitalleştirmek veya iyileştirmek için kullanma. Bunun yerine müşterinin dijital hayatında henüz sahip olmadığı bir yeni bankacılık nesnesi ve ona bağlı yeni bir müşteri davranışı tasarla.
+
+Yasak alan: Bunlar sıçrama değildir
+Aşağıdaki fikirleri üretme; bunlar süreç iyileştirmesidir, radikal yenilik değildir:
+• Daha hızlı, daha kolay veya daha az hatalı işlem
+• Daha kısa form, daha az bekleme, daha iyi takip veya daha görünür süreç
+• Daha iyi chatbot, daha iyi uyarı, daha güvenli transfer veya daha kişiselleştirilmiş teklif
+• Mevcut hesap, kart, kredi, sigorta, yatırım, transfer veya şikâyet yolculuğunu optimize eden uygulama ekranı
+• Yalnızca otomasyon, CRM kuralı, rapor, kampanya veya satış çağrısı
+
+Zorunlu sıçrama eşiği
+Konsept; hesap, kart, kredi, sigorta, uyarı ekranı, rapor, CRM özelliği veya salt YZ asistanı olamaz. Müşterinin para dışındaki en az bir varlığını yönetmesini sağlamalıdır:
+Dijital kimlik · veri izni · itibar · zaman · aile sorumluluğu · gelecekteki gelir · tüketim taahhüdü · dijital mülkiyet · yaşam geçişi · finansal dayanıklılık
+Aşağıdaki beş sorudan herhangi birine "hayır" yanıtı çıkarsa fikri reddet ve yeniden tasarla:
+1. Müşterinin ilk kez sahip olacağı, iki–üç kelimelik adlandırılabilir yeni bir nesne/varlık var mı?
+2. Bu nesne, müşteride yeni ve tekrarlanan bir davranış yaratıyor mu?
+3. Banka bu nesne aracılığıyla klasik ürün satışından farklı bir ekonomik değer veya gelir modeli oluşturabiliyor mu?
+4. Fikir, mevcut bankacılık işlemini optimize etmek yerine onu ortadan kaldırıyor, tersine çeviriyor veya müşterinin gözünde görünmezleştiriyor mu?
+5. Müşteri bunu deneyimledikten sonra eski bankacılığa dönmeyi anlamsız bulur mu?
+
+Üretim zinciri
+Aşağıdaki zinciri eksiksiz kur; her adım bir sonrakine neden olmalı:
+BIRAK → GÖZLEM → GİZLİ İHTİYAÇ → GELECEK SİNYALİ → YENİ BANKACILIK NESNESİ → SIÇRAMA → SÜRÜCÜ → 12. HAFTA SONUCU
+• BIRAK: Müdürün haftasından hangi rutin işi ve kaç saati serbest kaldı?
+• Gözlem: Müşteri bugün hangi dijital hayat anında görünmez biçimde zaman, güven veya karar enerjisi kaybediyor?
+• Gizli ihtiyaç: Müşteri geleneksel ürün diliyle söylemese de hangi sonucu, duyguyu veya kontrolü istiyor?
+• Gelecek sinyali: Bu yük, önümüzdeki üç yılda YZ ajanları, platform ekonomisi, parçalı gelir, dijital kimlik, dijital mülkiyet veya dijital dolandırıcılık nedeniyle nasıl büyüyecek?
+• Yeni bankacılık nesnesi: Müşterinin sahip olacağı, iki–üç kelimelik, daha önce bankacılıkta olmayan yeni varlığın adı nedir?
+• Sıçrama: Banka işlem aracısından çıkarak müşterinin hangi sorumluluğunu üstlenir?
+  – Zorunlu metafor: Bu yeni nesne, bankacılık dışındaki hangi sektörün mantığıyla çalışır? Yalnızca adı değil, o sektörün işleyen mekanizmasını finansal deneyime aktar.
+  – Görünür an: Müşteri ilk 10 saniyede ne görür? Banka onun yerine hangi yükü alır? Müşterinin vazgeçilmez kontrolü ne olarak kalır?
+• Sürücü: Her hafta yeni nesneyi kullanan, oluşturan veya güncelleyen müşteri oranını ölç.
+• 12. hafta sonucu: Müşterinin yeni davranışı tekrar ettiği için oluşan tek somut iş veya müşteri etkisini ölç.
+
+iPhone testi
+Çıktıyı teslim etmeden önce şu soruyu yanıtla:
+"Müşteri bu çözümü bugün tarif edemese de, deneyimledikten sonra eski bankacılığa dönmeyi neden istemez?"
+Yanıt yalnızca "daha hızlı", "daha kolay", "daha güvenli" veya "daha kişisel" ise fikir başarısızdır. Yanıt; müşterinin sahip olduğu yeni varlığı, kazandığı yeni kontrolü veya hayatından tamamen kaldırılan yükü açıklamalıdır.
+
+Pilot kuralı
+Büyük vizyonu 12 haftada inşa etmeye çalışma. Pilot, yalnızca şu en kritik varsayımı test etsin:
+"Müşteri bu yeni bankacılık nesnesini anlıyor, sahipleniyor ve yeniden kullanıyor mu?"
+Pilot sınırı: tek müşteri segmenti, tek hayat anı/yolculuk, tek KPI, 12 hafta, en fazla 50.000 $, mevcut mobil uygulama/CRM/şube araçları, sentetik veya anonimleştirilmiş veri.
+YZ; kredi tahsisi, yatırım tavsiyesi, müşteri uygunluğu, uyum veya bağlayıcı finansal karar vermez. Müşteri rızası, anlaşılır bilgilendirme, nihai müşteri onayı, geri alma/çıkış seçeneği ve insan desteği korunur.
+
+Çıktı formatı
+1. Ret masası: Önce üç sıradan fikir yaz; her birinin hangi yasağı ihlal ettiğini ve neden "iPhone testi"nden kaldığını tek cümleyle belirt.
+2. Vizyon kartı: Konsept adı; iki–üç kelimelik yeni bankacılık nesnesi; tek cümlelik devrimci vaat; müşteride yaratılan yeni davranış; bankanın yeni rolü; klasik ürün satışından ayrı gelir/değer motoru.
+3. Sıçrama zinciri tablosu: BIRAK → Gözlem → Gizli ihtiyaç → Gelecek sinyali → Yeni bankacılık nesnesi → Sıçrama → Sürücü → 12. hafta sonucu adımlarının her biri için tek satırlık tablo.</pre>
+      <div class="fill-hint"><b>Boşlukları</b> kendi BIRAK'ınızla doldurun. Çıktı bir öneridir — zinciri grup seçer, YZ değil.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FAZ 2 · FİKİR ÜRETME ============ -->
+<div class="phase" id="faz2">
+  <div class="ph-head" style="background:var(--green)">
+    <span class="fz">FAZ 2 · 20–42'</span><h3>Fikir Üretme — Konsepti Küçültme, Uygulama Evrenini Kur</h3>
+  </div>
+  <div class="ph-body">
+    <div>
+      <ul class="steps">
+        <li><span class="n" style="background:var(--green)">1</span>Faz 1 zincirini prompta yerleştirin. <b>Yeni nesne, müşteri davranışı, sürücü ve sonuç metrikleri SABİTTİR.</b></li>
+        <li><span class="n" style="background:var(--green)">2</span>10 uygulama mekanizması üretin: <b>4 tersine endüstri + 3 sektör çaprazlaması + 3 çoklu perspektif.</b></li>
+        <li><span class="n" style="background:var(--green)">3</span>Her fikir için: yeni davranış · sürücü bağlantısı · "pilot hilesi" yazın. Özellik değil; ritüel, temas, güven, ekosistem veya ekonomik motor üretin.</li>
+        <li><span class="n" style="background:var(--green)">4</span><b>5 Elmas ile süzün;</b> en güçlü 3 fikri tek deneyimin üç katmanına bağlayın.</li>
+      </ul>
+      <p class="note">Önce hacim, sonra eleme: "Bu yapılamaz" itirazını 10 fikir bitene kadar erteleyin.</p>
+    </div>
+    <div class="promptbox">
+      <div class="pb-top"><b>PROMPT · ÇAPRAZLAYICI VE RADİKAL FİKİR ÜRETİCİ</b><button class="copybtn" data-copy="p2">⧉ Kopyala</button></div>
+      <pre id="p2">Rol ve bağlam
+Sen, IDEO'nun Çaprazlayıcı, Deneyci, Engelleri Aşan ve İşbirlikçi yüzlerini birleştiren radikal uygulama mimarısın. Faz 1'de seçilen sıçrama fikrini küçültmez; onu müşterinin tekrar tekrar kullanacağı, bankanın yeni bir role kavuşacağı ve ekosistemin etrafında gelişeceği somut bir deneyime dönüştürürsün.
+Faz 1'den seçtiğim sabitler ekte — bunları değiştirme:
+• BIRAK: [Faz 1'de seçilen rutin ve kazanılan saat]
+• Gözlem: [Faz 1'de seçilen müşteri gözlemi]
+• Gizli ihtiyaç: [Faz 1'de seçilen gizli ihtiyaç]
+• Gelecek sinyali: [Faz 1'de seçilen gelecek sinyali]
+• Yeni bankacılık nesnesi: [Faz 1'de bulunan iki–üç kelimelik nesne]
+• Sıçrama vaadi: [Faz 1'deki devrimci vaat]
+• Hedef müşteri davranışı: [Faz 1'deki yeni ve tekrarlanan davranış]
+• Haftalık sürücü: [Faz 1'deki sürücü metriği]
+• 12. hafta sonucu: [Faz 1'deki sonuç metriği]
+Ben Türkiye'de bir banka şube müdürüyüm. Gerçek müşteri verisi paylaşmıyorum. Pilot sınırı: 12 hafta, en fazla 50.000 $, tek müşteri segmenti, tek hayat anı, mevcut mobil uygulama/CRM/şube araçları; sentetik veya anonimleştirilmiş veri.
+
+Kırmızı çizgi: Faz 1 fikrini küçültme
+Aşağıdakiler yasaktır; bunlar yeni uygulama yolu değil, konsepti sıradanlaştıran geri adımlardır:
+• Faz 1'deki yeni bankacılık nesnesini kart, kredi, hesap, kampanya, skor, teklif, rapor, chatbot veya uyarı ekranına indirmek
+• "Daha hızlı, daha kolay, daha kişiselleştirilmiş, daha az bekleme, daha iyi takip" gibi salt süreç iyileştirmesi üretmek
+• Sürücü metriğini yalnızca tıklama, açılma, SMS dönüşü veya çalışan aktivitesiyle değiştirmek
+• Müşterinin nihai kontrolünü kaldıran ya da YZ'ye kredi, yatırım, uygunluk, uyum veya bağlayıcı işlem kararı veren tasarım önermek
+• Büyük vizyonu 12 haftada teknoloji projesi olarak bütünüyle inşa etmeye çalışmak
+
+Faz 2 hedefi
+Faz 1'de bulunan yeni bankacılık nesnesinin müşteride anlaşıldığını, istendiğini, oluşturulduğunu ve yeniden kullanıldığını kanıtlayacak; birbirinden gerçekten farklı 10 uygulama konsepti üret.
+Her fikir, aşağıdaki beş uygulama katmanından en az ikisini birleştirmelidir:
+1. Ritüel: Müşterinin haftalık/aylık tekrar edeceği yeni davranış veya alışkanlık
+2. Mekân/temas: Mobil ekran, şube, video görüşme, aile ortamı, iş yeri, e-ticaret veya partner platformu
+3. Güven mekanizması: Rıza, geri alma, şeffaflık, insan desteği, doğrulama veya müşterinin seçtiği sınır
+4. Ekosistem: Aile, KOBİ, platform, ödeme kuruluşu, sigorta, belediye, eğitim, e-ticaret veya dijital hizmet partneri
+5. Ekonomik motor: Abonelik, premium katman, platform/entegrasyon geliri, partner paylaşımlı gelir, kayıp/temas maliyeti önleme veya yeni müşteri yaşam boyu değeri
+
+A) Hacim ve yıkıcı çeşitlilik: 10 fikir
+Her fikir tek cümle olacak; başında isimlendirilmiş bir uygulama mekanizması bulunacak ve Faz 1'in sürücü metriğini doğrudan oynatacak. Aynı metaforu, aynı kanalı veya aynı çözüm mantığını tekrar etme.
+1. Tersine endüstri — 4 fikir
+Bankacılıkta varsayılan bir kuralı tersine çevir. Her fikirde önce şu kalıbı görünür yap:
+"Bugün müşteri yapmak zorunda; bu uygulamada banka/ekosistem yapar."
+Tersine çevrilecek kural; yalnızca işlem hızı değil, sahiplik, yetki, zamanlama, fiyatlama, bilgi asimetrisi, hizmetin nerede başladığı, kimin kimi doğruladığı, kimin ilk adımı attığı veya kimin risk taşıdığı olabilir.
+2. Trisociation — 3 fikir
+Aşağıdaki sektör kümelerinden üç farklı küme seç; her fikirde yalnızca sektör adını değil, o sektördeki çalışan mekanizmayı bankacılık deneyimine taşı:
+• Sağlık: triyaj, koruyucu bakım, hasta dosyası, tedavi planı, ikinci görüş
+• E-ticaret/lojistik: görünür teslimat, paketleme, iade, abonelik, rota, güvenli teslim
+• Oyun/platform ekonomisi: görev, seviye, güvenilirlik, topluluk, yaratıcı ekonomi, mikro-ödül
+• Otelcilik/seyahat: check-in, oda ataması, sadakat statüsü, concierge, seyahat planı
+• Eğitim: kişisel öğrenme rotası, usta–çırak, simülasyon, yeterlilik rozeti
+• Enerji/mobilite: bütçe kotası, paylaşım, talep yönetimi, bakım öngörüsü, dinamik rota
+• Hukuk/vasiyet: yetki devri, temsil, geri alma, emanet, koşullu talimat
+3. Çoklu perspektif — 3 fikir
+Müşteri, şube çalışanı, Garanti BBVA yönetimi ve regülatörün tamamını aynı anda şaşırtacak üç mekanizma tasarla. Her fikirde parantez içinde dört tarafın ayrı kazanımını yaz:
+Müşteri: … | Şube çalışanı: … | Yönetim: … | Regülatör: …
+"Regülatör de mutlu olur" gibi genel ifade kullanma; somut fayda yaz: örneğin anlaşılır rıza kaydı, geri alınabilir yetki, izlenebilir müşteri onayı, insan müdahalesi kaydı, şikâyet önleme veya finansal okuryazarlık kanıtı.
+
+B) Özgünlük kontrolü: Her fikrin altında mini test
+Her fikrin altına, tek satırda aşağıdakileri yaz:
+• Yeni davranış: Müşterinin eskiden yapmadığı, tekrar edeceği somut hareket
+• Sürücü bağlantısı: Bu mekanizma haftalık sürücüyü neden artırır?
+• Pilot hilesi: Büyük teknolojiyi kurmadan bu fikri 12 haftada nasıl "mış gibi" deneyimletirsin?
+"Pilot hilesi" için concierge yöntemi, rol canlandırma, tıklanabilir prototip, sade iş akışı, kontrollü SMS/video/şube daveti, insan destekli arka plan işlemi, sahte kapı testi veya sentetik senaryo kullanabilirsin. Ama gerçek müşteriyi yanıltma; deneyin pilot olduğunu açıkça belirt.
+
+C) Elmas filtresi: Seç ve derinleştir
+Her fikri 1–5 arasında puanla:
+1. Gelecek gücü: Üç yıllık teknoloji/davranış/ekosistem sinyaliyle besleniyor mu?
+2. Kökten değer: Faz 1'deki gizli ihtiyacı gerçekten çözüyor mu?
+3. Ekonomik motor: Klasik ürün satışından farklı değer veya gelir yaratıyor mu?
+4. Taklit bariyeri: Rakibin 12 ayda kopyalayamayacağı müşteri alışkanlığı, ekosistem, güven tasarımı, operasyonel ritim veya veri/öğrenme döngüsü yaratıyor mu?
+5. Vizyon sadakati: Faz 1'deki yeni bankacılık nesnesini büyütüyor mu; yoksa onu sıradan özelliğe mi indirgiyor?
+Önce 10 fikri puanla. Ardından yalnızca toplam puanı en yüksek üç fikri ★ ile işaretle. Puan eşitliğinde "vizyon sadakati" puanı yüksek olanı seç.
+
+D) En güçlü üçlü için birleştirme görevi
+Seçilen üç fikri aynı anda üç ayrı pilot olarak önermek yerine, onları tek bir ürün deneyiminin üç katmanı olarak bağla. Her katmanın müşteri için ne yaptığını, bankanın hangi yükü üstlendiğini ve bu katmanın haftalık sürücüyü nasıl oynattığını birer cümleyle yaz.
+
+Çıktı formatı
+1. Uygulama fikirleri tablosu: # | Tür | Uygulama mekanizması ve tek cümlelik fikir | Yeni davranış | Sürücü bağlantısı | 12 haftalık pilot hilesi
+2. Elmas filtresi tablosu: # | Fikir kısa adı | Gelecek gücü | Kökten değer | Ekonomik motor | Taklit bariyeri | Vizyon sadakati | Toplam
+3. Birleşik güçlü üçlü: Katman | Seçilen fikir | Müşteri için deneyim | Bankanın üstlendiği yük | Sürücü etkisi
+4. Uygulama etiketi — tek cümleyle bitir:
+"Bu uygulama, [yeni bankacılık nesnesi]ni yalnızca bir fikir olmaktan çıkarır; müşterinin [yeni davranışı] için günlük/haftalık altyapıya dönüştürür ve bankacılık ile [sektör/ekosistem] arasındaki sınırı yıkar."</pre>
+      <div class="fill-hint"><b>Köşeli parantezleri</b> Faz 1 çıktınızla doldurun — sabitler DEĞİŞTİRİLMEZ.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ OPSİYONEL · PRE-MORTEM ============ -->
+<div class="phase" id="faz3">
+  <div class="ph-head" style="background:var(--red)">
+    <span class="fz">OPSİYONEL · 42–57' · Zaman Yeter ise</span><h3>Pre-Mortem — Kararı Vermeden Test Et: Kaldıracı Kır, Önlemle Güçlendir</h3>
+  </div>
+  <div class="ph-body">
+    <div>
+      <ul class="steps">
+        <li><span class="n" style="background:var(--red)">1</span>Faz 1–2 sabitlerini ve Elmas filtresinin en zayıf kriterini prompta yerleştirin — YZ artık karşı taraf.</li>
+        <li><span class="n" style="background:var(--red)">2</span>5 nedeni sesli okuyun; her birini "bizde de olur mu?" diye tek tek oylayın.</li>
+        <li><span class="n" style="background:var(--red)">3</span>İlk 2 önlemi kendi şubenize uyarlayın — genel önlem kabul etmeyin.</li>
+        <li><span class="n" style="background:var(--red)">4</span>Sıçrama + 2 risk + 2 önlem = Yönetici Özeti'nin hammaddesi.</li>
+      </ul>
+      <p class="note">Marcus'un baştan göremediğini, siz baştan görün. Amaç fikri öldürmek değil — YZ burada bir düşünce ortağıdır, karar verici değil.</p>
+    </div>
+    <div class="promptbox">
+      <div class="pb-top"><b>PROMPT · MÜCADELECİ SAHNEDE</b><button class="copybtn" data-copy="p3">⧉ Kopyala</button></div>
+      <pre id="p3">Rol ve duruş
+Sen bankanın risk, uyum ve deney güvenliği yöneticisisin; Gary Klein'ın Pre-Mortem yaklaşımını uygularsın. Kötümser ama adilsin: fikri küçümsemez, "bu yapılamaz" diyerek kapatmaz; pilot başarısız olursa bunun en olası nedenlerini önceden görünür kılar ve şube müdürünün kontrol edebileceği koruyucu hamleleri seçersin.
+Ben masadaki Mücadeleciyim. Gerçek müşteri verisi paylaşmıyorum.
+
+Kilitli girdiler
+Aşağıdaki Faz 1, Faz 2 ve Faz 3 çıktıları ekip tarafından seçilmiştir. Bunları değiştirme, yeni ürün fikri üretme, sıçramayı süreç iyileştirmesine indirgeme veya başarı metriğini başka bir metrikle değiştirme. Yalnızca kırılma noktalarını ve korunma hamlelerini analiz et.
+
+Faz 1 — Vizyon sabitleri
+• BIRAK: [Devredilen/ortadan kaldırılan rutin + kazanılan haftalık saat]
+• Fırsat / gözlem: [Müşterinin görünmeyen yükü veya gelecek sinyali]
+• Gizli ihtiyaç: [Müşterinin henüz geleneksel ürün diliyle söylemediği ihtiyaç]
+• Yeni bankacılık nesnesi: [İki–üç kelimelik nesne]
+• Sıçrama vaadi: [Bankanın eski rolünden yeni rolüne geçiş]
+• Yeni müşteri davranışı: [Müşterinin oluşturacağı / güncelleyeceği / tekrar kullanacağı davranış]
+• Haftalık sürücü metriği: [Aynen yaz]
+• 12. hafta sonuç metriği: [Aynen yaz]
+
+Faz 2 — Uygulama sabitleri
+• Seçilen uygulama üçlüsü: [Giriş ritüeli → görünür deneyim → güven/ekosistem ve öğrenme döngüsü]
+• Tek segment: [Hedef müşteri grubu]
+• Tek hayat anı: [Pilotlanan müşteri anı]
+• Pilot hipotezi: [Müşterinin yeni nesneyi anlayacağı, sahipleneceği ve yeniden kullanacağı varsayımı]
+• Elmas filtresinde en düşük puan: [Gelecek gücü / kökten değer / ekonomik motor / taklit bariyeri / vizyon sadakati]
+
+Faz 3 — Pilot güvenlik sınırları
+• Pilot kapsamı: 12 hafta, en fazla 50.000 $, tek segment, tek hayat anı, mevcut mobil/CRM/şube araçları, sentetik veya anonimleştirilmiş veri
+• Müşteri korumaları: [Açık rıza, anlaşılır bilgilendirme, nihai müşteri onayı, geri alma/çıkış, insan desteği, kayıt/izlenebilirlik]
+• Pazartesi ilk adım: [Başlatılacak somut mikro-eylem]
+
+Başarısızlık senaryosu
+12. haftadayız. Pilot başarısız oldu. Haftalık sürücü metriği başlangıç seviyesinin üzerinde kalıcı biçimde artmadı; müşteri yeni bankacılık nesnesini anlamadı, oluşturmadı, güncellemedi veya ikinci kez kullanmadı. Sonuç metriği de beklenen yönde hareket etmedi.
+
+Önce kırılma noktasını bul
+Analize, Elmas filtresinde en düşük puan alan kriterden başla. Aşağıdaki varsayımı test et:
+• Gelecek gücü düşükse: Ekip gerçek müşteri gerilimi yerine teknoloji modası mı seçti?
+• Kökten değer düşükse: Yeni nesne gerçek bir yükü mü çözüyor, yoksa ekip için ilginç ama müşteri için gereksiz mi?
+• Ekonomik motor düşükse: Müşteri davranışı oluşsa bile banka için sürdürülebilir değer/gelir mantığı var mı?
+• Taklit bariyeri düşükse: Fikir bankanın yeni rolünü kurmak yerine herkesin kopyalayabileceği bir özellik mi oldu?
+• Vizyon sadakati düşükse: Faz 2 uygulaması, Faz 1'deki radikal nesneyi kart/kampanya/uyarı/CRM özelliğine mi indirgedi?
+
+Görev
+1. Beş başarısızlık nedeni
+En olası beş başarısızlık nedenini olasılık sırasına göre yaz. İlk neden mutlaka en düşük Elmas kriteriyle ilişkili olmalıdır. Aşağıdaki beş başlığın her biri en az bir kez ele alınmalıdır:
+• Müşteri davranışı: Müşteri yeni nesneyi neden anlamadı, güvenmedi, kurmadı veya tekrar kullanmadı?
+• Uygulama/operasyon: Giriş ritüeli, görünür deneyim, şube desteği veya ekosistem mekanizması nerede koptu?
+• Uyum, veri ve güven: Rıza, veri minimizasyonu, müşteri sırrı, KVKK/BDDK, açıklanabilirlik, geri alma veya insan onayı nerede müşteri değerini zedeledi ya da pilotu durdurdu?
+• Ekip benimsemesi: Şube çalışanı yeni rolü neden sahiplenmedi; neden eski satış/işlem refleksine döndü?
+• BIRAK'ın geri dönüşü: Devredilen rutin neden yeniden şube müdürünün veya ekibin haftasına döndü; kazanılan zaman neden yeni davranışı büyütmeye yatırılmadı?
+Her neden şu dört parçayı içersin:
+• Başarısızlık nedeni: Bir cümle, somut ve suçlamayan dil
+• Kırılan varsayım: Pilotun hangi varsayımı yanlış çıktı?
+• Hayal kırıklığı yaşayan taraf: Müşteri / şube çalışanı / Garanti BBVA yönetimi; birden fazlası olabilir
+• Erken uyarı sinyali: 2. veya 3. haftada hangi gözlenebilir işaret bu riski haber verirdi?
+
+2. İlk iki risk için pazartesi hamlesi
+İlk iki ve en olası risk için, şube müdürünün kendi yetkisiyle bu hafta başlatabileceği birer önlem öner. Önlemler şu niteliklerde olmalı:
+• "Eğitim verin", "iletişimi artırın", "uyumla görüşün" gibi genel tavsiye olmasın
+• Pazartesi sabahı başlayabilecek somut bir eylem olsun
+• Sorumlusu, hedef katılımcısı, süresi ve görülecek çıktısı net olsun
+• Pilotun radikal vaadini küçültmesin; yalnızca yanlış varsayımı düşük maliyetle erken test etsin
+• Gerçek müşteri verisi, gerçek ödeme/işlem yetkisi veya hassas veri paylaşımı gerektirmesin
+Önlem kalıbı:
+"Pazartesi [saat]: [şube müdürü/rol], [sayı] [hedef segment veya çalışan] ile [süre] boyunca [somut test/deney] yapar; [kanıt/ölçüm] görülürse [karar/sonraki adım] alınır."
+
+3. Çıktı biçimi
+Kısa yaz; yeni konsept önermeden yalnızca aşağıdaki iki tabloyu üret.
+A. Pre-mortem tablosu: Sıra | Başarısızlık nedeni | Kırılan varsayım | Hayal kırıklığı yaşayan taraf | 2.–3. hafta erken uyarı sinyali
+B. Bu hafta iki önlem: Öncelikli risk | Pazartesi hamlesi | Sorumlu | Süre | Görülecek kanıt / karar eşiği
+
+4. Kapanış cümlesi
+Sonunda yalnızca şu kalıbı tamamla:
+"Bu pilotun amacı, [yeni bankacılık nesnesi]ni kanıtlamak değil; müşterinin [yeni davranış] davranışını gerçekten isteyip istemediğini, güvenli ve geri alınabilir biçimde öğrenmektir."</pre>
+      <div class="fill-hint"><b>Köşeli parantezleri</b> Faz 1–2 çıktınızla (varsa Faz 3 pilot sınırlarıyla) doldurun.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FAZ 3 · YÖNETİCİ ÖZETİ ============ -->
+<div class="phase" id="faz4">
+  <div class="ph-head" style="background:var(--purple)">
+    <span class="fz">FAZ 3 · 57–72'</span><h3>Yönetici Özeti — Vizyonu Kanıt Pilotuna Dönüştürün</h3>
+  </div>
+  <div class="ph-body">
+    <div>
+      <ul class="steps">
+        <li><span class="n" style="background:var(--purple)">1</span>Faz 1 ve Faz 2 çıktısını <b>değiştirmeyin</b> — kilitli girdiler: FIRSAT · BIRAKIYORUZ · YENİ BANKACILIK NESNESİ · SIÇRAMA VAADİ · SEÇİLEN UYGULAMA ÜÇLÜSÜ · SÜRÜCÜ + SONUÇ · PİLOT SINIRI (tek segment · tek hayat anı · 12 hafta · ≤ 50.000 USD).</li>
+        <li><span class="n" style="background:var(--purple)">2</span>Hikayeci promptu çalıştırır; çıktıyı üst yönetimin 3 dakikada karar vereceği tek sayfalık yatırım hikâyesine grup birlikte çevirir.</li>
+        <li><span class="n" style="background:var(--purple)">3</span><b>10 saniye testi:</b> Fırsat, sıçrama, KPI ve karar talebi tek bakışta anlaşılmalı.</li>
+        <li><span class="n" style="background:var(--purple)">4</span>Ekran görüntüsünü WhatsApp grubuna gönderin; 45 gün sonra Yansıtma Çemberi'nde yeniden bakın.</li>
+      </ul>
+    </div>
+    <div class="promptbox">
+      <div class="pb-top"><b>PROMPT · HİKAYECİ SAHNEDE</b><button class="copybtn" data-copy="p4">⧉ Kopyala</button></div>
+      <pre id="p4">Rol: Hikayeci
+Sen; üst yönetim sunumları, ürün vizyonu, iş modeli anlatısı ve müşteri deneyimi konusunda uzman bir kurumsal iletişim ve strateji danışmanısın. Ben masadaki Hikayeciyim.
+Görevin; Faz 1'de seçilmiş radikal sıçramayı ve Faz 2'de seçilmiş uygulama mekanizmalarını, üst yönetimin üç dakikada anlayıp pilot kararı verebileceği tek sayfalık 16:9 yönetici özeti görseline dönüştürmektir.
+Gerçek müşteri verisi kullanma veya isteme. Verilmeyen sayısal sonuçları uydurma; bunları hipotez, hedef veya ölçülecek etki olarak açıkça etiketle.
+
+Kilitli girdiler
+Aşağıdaki girdiler Faz 1 ve Faz 2 ekipleri tarafından seçilmiştir. Bunları değiştirme, daha sıradan bir öneriye indirgeme, yeni bir ürün önerme veya yeni bir hedef metrik tanımlama. Yalnızca anlatıyı sadeleştir, karar verilebilir hale getir ve görselleştir.
+
+Faz 1'den gelen girdiler
+• FIRSAT / gözlem: [Faz 1'de seçilen müşteri sürtünmesi veya gelecek sinyali]
+• BIRAKIYORUZ: [Bırakılan rutin iş ve haftalık kazanılan zaman]
+• Gizli ihtiyaç: [Faz 1'de seçilen ifade edilmemiş müşteri ihtiyacı]
+• Gelecek sinyali: [Seçilen teknoloji/davranış/ekosistem sinyali]
+• Yeni bankacılık nesnesi: [İki–üç kelimelik adlandırılmış nesne]
+• Sıçrama vaadi: [Faz 1'deki devrimci vaat]
+• Hedef müşteri davranışı: [Müşterinin yeni ve tekrarlanan davranışı]
+• Sürücü metriği: [Haftalık sürücü]
+• Sonuç metriği: [12. hafta sonuç metriği]
+
+Faz 2'den gelen girdiler
+• Seçilen uygulama mekanizması / güçlü üçlü: [Faz 2'de seçilen birleştirilmiş üç mekanizma]
+• Tek pilot segmenti: [Hedef müşteri grubu]
+• Tek hayat anı / yolculuk: [Tek kullanım anı]
+• Pilot öğrenme hipotezi: [Müşterinin yeni nesneyi anlayacağı, sahipleneceği ve tekrar kullanacağına ilişkin hipotez]
+• Pilot kapsamı: 12 hafta, en fazla 50.000 $, mevcut mobil uygulama/CRM/şube imkânları, sentetik veya anonimleştirilmiş veri
+• Müşteri korumaları: [Açık rıza, müşteri onayı, geri alma/çıkış, açıklanabilirlik, insan desteği ve ilgili uyum kontrolleri]
+
+Hikâye omurgası
+Yönetici özetini aşağıdaki tek mantık zinciri etrafında kur:
+Fırsat → Bıraktığımız rutin → Yeni müşteri davranışı → Seçilen yeni bankacılık nesnesi → 12 haftalık kanıt → Ölçekleme kararı
+Ana mesaj mutlaka şu seviyede olmalıdır:
+"Bu, mevcut bir işlemi iyileştiren bir dijital proje değildir; müşterinin [yeni davranış] davranışını mümkün kılan [yeni bankacılık nesnesi] altyapısı için düşük riskli, ölçülebilir bir kanıt pilotudur."
+
+Zorunlu tasarım ilkeleri
+• Tek slayt, 16:9 yatay format.
+• Bir yönetici slaytı 10 saniyede taradığında fırsatı, sıçramayı, KPI'ı ve karar talebini anlayabilmeli.
+• Slaytta en fazla 55–70 kelime gövde metni kullan; uzun paragraf, açıklama duvarı ve küçük puntolu tablo kullanma.
+• Her bölüm en fazla iki kısa cümle; tercihen tek güçlü cümle.
+• Bir ana metafor veya görsel zincir kullan; farklı ikon stili, süsleme veya rakip metaforlarla kalabalık yaratma.
+• Faz 1'in yeni bankacılık nesnesini görünür ve büyük yaz; slaytın merkezinde müşteri davranışı–nesne ilişkisi yer alsın.
+• Pilot, nihai ürünün tamamı değil; en büyük varsayımı test eden minimum kanıt deneyi olarak anlatılsın.
+• "İnovasyon", "dijital dönüşüm", "müşteri odaklılık", "sinerji", "ekosistem" gibi içi boş genel ifadeleri kullanma; somut fiil, nesne ve müşteri anı kullan.
+• "Daha hızlı, daha kolay, daha kişiselleştirilmiş" gibi süreç iyileştirme diliyle sıçramayı küçültme.
+• Renk körlüğü açısından sadece kırmızı–yeşil ayrımıyla anlam verme; metin, ikon ve desen/kontrast kullan.
+
+Zorunlu başlıklar
+Aşağıdaki başlıkları aynen kullan. Her başlığın altında en fazla iki kısa cümle veya üç kısa madde yer alsın.
+1. FIRSAT: Bugünkü görünmeyen müşteri yükünü ve gelecek sinyalini tek cümlede birleştir.
+Kalıp: "Müşteri bugün ___; [gelecek sinyali] ile bu yük büyüyor."
+2. BIRAKIYORUZ: Serbest bırakılan rutin işi ve kapasiteyi yaz; bu zamanın hangi yeni müşteri davranışına yatırıldığını belirt.
+Kalıp: "Haftada _ saatlik rutinini bırakıyor; bu kapasiteyi müşterinin davranışını başlatmak için kullanıyoruz."
+3. SIÇRAMA (YENİLİKÇİ HAMLE): Yeni bankacılık nesnesini başlık içinde görünür yap. Bankanın eski rolünden yeni rolüne geçişini tek cümlede açıkla.
+Kalıp: "[Yeni bankacılık nesnesi] ile banka ___ olmaktan çıkar; müşterinin ___ altyapısı olur."
+Altına Faz 2'den gelen güçlü üçlüyü, yalnızca üç fiille ifade et:
+Başlat → Sınırla → Geri Al veya seçilen mekanizmaya uygun üç fiil.
+4. 12 HAFTALIK PİLOT PLANI: Pilotun amacını ürün geliştirme değil, müşteri davranışı kanıtı olarak yaz. En fazla üç adım kullan:
+• Hafta 1–2 | Anlat ve seçtir: [Segment] müşterisine [nesneyi] gerçekçi ama pilot olduğu açık deneyimle tanıt; müşterinin kavrama/sahiplenme davranışını ölç.
+• Hafta 3–8 | Deneyimlet ve izle: [Tek hayat anında] seçilen mekanizmayı tıklanabilir prototip, concierge hizmet veya kontrollü akışla deneyimlet; haftalık sürücüyü izle.
+• Hafta 9–12 | Tekrarı kanıtla: Müşterinin nesneyi ikinci kez oluşturma, güncelleme veya yeniden kullanma niyetini ve sonuç metriğini ölç; dur/ölçekle kararı ver.
+5. SÜRÜCÜ METRİĞİ (haftalık): Faz 1'den gelen sürücü metriğini aynen yaz. Onu "neden şimdi izliyoruz?" sorusunu yanıtlayan en fazla bir cümleyle tamamla.
+6. SONUÇ METRİĞİ (12 hafta): Faz 1'den gelen sonuç metriğini aynen yaz. Verilmeyen yüzde, TL, müşteri sayısı veya gelir sonucu uydurma.
+7. ÜÇ TARAFIN KAZANCI: Aşağıdaki üç taraf için ayrı, kısa ve somut fayda yaz:
+• Müşteri: Hangi yükten kurtulur, hangi yeni kontrolü kazanır?
+• Çalışan: Hangi tekrar eden talep, açıklama veya operasyon yükü azalır; hangi daha değerli role geçer?
+• Garanti BBVA yönetimi: Hangi yeni davranış, öğrenme varlığı, maliyet önleme, farklılaşma veya yeni gelir seçeneği oluşur?
+Her fayda "daha iyi müşteri deneyimi" gibi genel ifade değil; gözlenebilir sonuç olmalıdır.
+8. EN BÜYÜK RİSK VE ÖNLEMİ: En büyük iki riski seç; her riski karşılık gelen tek önlemle eşleştir. Riskleri düşük göstermek yerine dürüst ve yönetilebilir yaz.
+Pre-mortem sorusu: "Pilot 12. haftada başarısız olmuş olsaydı, en olası iki neden ne olurdu?"
+9. PAZARTESİ İLK ADIM: Slaydın kapanışında, sorumlusu belli, izin beklemeyen, en fazla bir cümlelik eylem yaz:
+"Pazartesi: [rol/ekip], [hedef segmentten] [sayı] müşteriyle, [pilot nesnesinin] 10 dakikalık kavram testini başlatır."
+
+Çıktı biçimi
+Çıktıyı iki parçada üret:
+A. Yönetici özeti metni: Yukarıdaki dokuz başlığı içerik sınırlarına uyarak yaz.
+B. Görsel üretim brifi: 16:9 tek slayt için uygulanabilir tasarım yönergesi ver:
+• Yerleşim: başlık, merkezde sıçrama nesnesi, solda fırsat/bırakıyoruz, sağda KPI/pilot, altta üç taraf–risk–pazartesi ilk adım
+• Renk paleti: Garanti BBVA koyu lacivert, beyaz, açık gri; vurgu için erişilebilir turkuaz veya altın sarısı; yalnızca renkle anlam kurma
+• Tipografi: Başlık Source Serif 4, içerik Lato
+• En fazla 4 ikon; çizgisel, aynı tarz, metni tekrar etmeyen ikonlar
+• Metin hiyerarşisi: Başlık 30–36 pt, bölüm başlıkları 13–16 pt, gövde 10–13 pt
+• Görsel odak: [Yeni bankacılık nesnesi] ve "eski rol → yeni rol" dönüşümü
+Sonuç, slayta doğrudan kopyalanabilir Türkçe metin ve tasarım brifi olarak verilsin.</pre>
+      <div class="fill-hint"><b>Köşeli parantezleri</b> Faz 1–2 (ve varsa Pre-Mortem) çıktınızla doldurun — kilitli girdiler DEĞİŞTİRİLMEZ.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ARENA ============ -->
+<section id="arena">
+  <div class="kicker" style="color:var(--orange)">Arena · 72–90'</div>
+  <h2>Arena — 2 Dakikada İkna Et</h2>
+  <div class="rules">
+    <div class="rule r2"><b>📣 Sunum formatı</b><p>Fırsat (30 sn) → Fikir (45 sn) → Ölçüm + ilk adım (45 sn). Slayt yok — telefondaki özet + söz.</p></div>
+    <div class="rule r1"><b>❓ Jüri sorusu</b><p>Her sunuma salondan bir Zor Soru Kartı: risk/uyum, bütçe sahibi veya şüpheci meslektaş perspektifi.</p></div>
+    <div class="rule r4"><b>📅 45 gün sonra</b><p>Bu çıktılar Yansıtma Çemberi'nin girdisi: "Ne demiştiniz, ne denediniz, ne öğrendiniz?"</p></div>
+    <div class="rule r3"><b>🏁 Kapanış</b><p>BIRAK → KAZAN → YATIR → ÖLÇ — Prova yok, hazırlık var. Pilot pazartesi başlıyor.</p></div>
+  </div>
+</section>
+
+<!-- ============ MANİFESTO ============ -->
+<section id="manifesto">
+  <div class="kicker" style="color:var(--green)">M4 · Manifesto · Atölye Kapanışı · 15 Dk</div>
+  <h2>Zincirinizi Kurum Cümlesine Yükseltin</h2>
+  <p class="lede">Bizi geleceğe taşıyacak 3 cümle — manifesto yazılmaz, bugün kurduğunuz zincirden damıtılır. Akış: 4' bireysel taslak → 7' grup sentezi → 4' paylaşım + kalibre soru. Grubunuzu seçin, cümlelerinizi yazın ve kaydedin. Girdiler bu cihazda saklanır.</p>
+
+  <div class="grouptabs" id="grouptabs">
+    <button data-g="1" class="on">Grup 1</button>
+    <button data-g="2">Grup 2</button>
+    <button data-g="3">Grup 3</button>
+    <button data-g="4">Grup 4</button>
+    <button data-g="S" class="summary-tab">📋 Tüm Gruplar</button>
+  </div>
+
+  <!-- group panel -->
+  <div class="mpanel" id="groupPanel">
+    <h3 id="gTitle">Grup 1 · Manifesto</h3>
+    <label class="f" style="margin-top:10px">Grup üyeleri <span class="hint">Max 5 kişi — isim yazmanız yeterli.</span></label>
+    <div class="members">
+      <input type="text" id="m0" maxlength="40" placeholder="Üye 1">
+      <input type="text" id="m1" maxlength="40" placeholder="Üye 2">
+      <input type="text" id="m2" maxlength="40" placeholder="Üye 3">
+      <input type="text" id="m3" maxlength="40" placeholder="Üye 4">
+      <input type="text" id="m4" maxlength="40" placeholder="Üye 5">
+    </div>
+
+    <div class="mrow b1">
+      <span class="tag">1 · BIRAKIYORUZ</span>
+      <div class="sentence">"Biz, Garanti BBVA liderleri olarak, <input type="text" id="s1" placeholder="____________________"> bırakıyoruz."</div>
+      <div class="src">← BIRAK · Atölyedeki BIRAK'ınız ilk adayınız — şubenizden kuruma genelleyin.</div>
+    </div>
+
+    <div class="mrow b2">
+      <span class="tag">2 · BENİMSİYORUZ</span>
+      <div class="sentence">"Biz, <input type="text" id="s2" placeholder="____________________"> benimsiyoruz."</div>
+      <div class="src">← KALDIRAÇ · Kaldıracınızı davranış cümlesine çevirin — yolculuk anını koruyun.</div>
+    </div>
+
+    <div class="mrow b3">
+      <span class="tag">3 · ÖLÇECEĞİZ</span>
+      <div class="sentence">"Biz, başarımızı <input type="text" id="s3" placeholder="____________________"> ile ölçeceğiz."</div>
+      <div class="src">← SÜRÜCÜ · SONUÇ · Sürücü metriğiniz hazır: 45 günde Yansıtma Çemberi'nde sürücüye, 12 haftada sonuca bakacağız.</div>
+    </div>
+
+    <div class="kalibre">
+      <b>Kalibre soru: "Bu cümleyi 45 gün sonra nasıl test ederiz?"</b>
+      <p>Cevabı yoksa klişedir — 60 saniyede keskinleştirin.</p>
+      <textarea id="s4" placeholder="Testi buraya yazın: hangi veriye bakacağız, kim raporlayacak?"></textarea>
+    </div>
+
+    <div class="rulestrip">
+      <span>KURAL</span><span>Spesifik</span><span>Gözlenebilir</span><span>Garanti BBVA'ya özgü</span><span>Klişe yok</span>
+    </div>
+
+    <div class="savebar">
+      <button class="btn green" id="saveBtn">💾 Kaydet</button>
+      <button class="btn ghost" id="copyManBtn">⧉ Manifestoyu Kopyala</button>
+      <button class="btn warn" id="clearBtn">Temizle</button>
+      <span class="status" id="saveStatus"></span>
+    </div>
+  </div>
+
+  <!-- summary panel -->
+  <div id="summaryPanel" style="display:none">
+    <p class="lede" style="margin-top:6px">Kohort çıktısı — fotoğraf → panel. Kohortlar birleşip kümülatif manifestoyu oluşturuyor.</p>
+    <div id="sumCards"></div>
+    <div class="savebar">
+      <button class="btn" id="copyAllBtn">⧉ Tüm Manifestoları Kopyala</button>
+      <button class="btn ghost" onclick="window.print()">⎙ Yazdır / PDF</button>
+    </div>
+  </div>
+</section>
+
+<div class="footer">
+  <b>İnovasyon ile Geleceği Şekillendirmek</b> · Deneyimli Lider · CEO Mandatı: 12 hafta · 50.000 $ · risk-averse · kendi yetki alanında pilot<br>
+  Management Centre Türkiye (MCT) × Garanti BBVA Kampüs · Danışman: Ali Rıza Küçük · Girdiler yalnızca bu tarayıcıda saklanır (KVKK: gerçek müşteri verisi girmeyin).
+</div>
+
+</main>
+</div>
+
+<div id="toast">Kopyalandı ✓</div>
+
+<script>
+/* ---------- nav ---------- */
+const nav = document.getElementById('sidenav');
+document.getElementById('hamburger').addEventListener('click', ()=> nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', ()=> nav.classList.remove('open')));
+
+/* active link on scroll */
+const links = [...nav.querySelectorAll('a')];
+const targets = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      links.forEach(l=>l.classList.toggle('active', l.getAttribute('href')==='#'+e.target.id));
+    }
+  });
+},{rootMargin:'-30% 0px -60% 0px'});
+targets.forEach(t=>obs.observe(t));
+
+/* ---------- toast ---------- */
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>toast.classList.remove('show'), 1800);
+}
+
+/* ---------- copy prompts ---------- */
+async function copyText(text){
+  try{ await navigator.clipboard.writeText(text); return true; }
+  catch(e){
+    const ta = document.createElement('textarea');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(_){}
+    document.body.removeChild(ta); return true;
+  }
+}
+document.querySelectorAll('.copybtn').forEach(btn=>{
+  btn.addEventListener('click', async ()=>{
+    const pre = document.getElementById(btn.dataset.copy);
+    await copyText(pre.innerText);
+    btn.classList.add('copied'); btn.textContent = '✓ Kopyalandı';
+    showToast('Prompt panoya kopyalandı ✓');
+    setTimeout(()=>{ btn.classList.remove('copied'); btn.textContent = '⧉ Kopyala'; }, 2000);
+  });
+});
+
+/* ---------- manifesto storage ---------- */
+const KEY = 'gbbva_manifesto_v2';
+let currentGroup = '1';
+function loadAll(){
+  try{ return JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ return {}; }
+}
+function saveAll(data){
+  try{ localStorage.setItem(KEY, JSON.stringify(data)); return true; }
+  catch(e){ return false; }
+}
+const fields = ['m0','m1','m2','m3','m4','s1','s2','s3','s4'];
+
+function fillPanel(g){
+  const data = loadAll()[g] || {};
+  fields.forEach(f=>{ document.getElementById(f).value = data[f] || ''; });
+  document.getElementById('gTitle').textContent = 'Grup ' + g + ' · Manifesto';
+  document.getElementById('saveStatus').textContent = data._saved ? 'Son kayıt: ' + data._saved : '';
+}
+function collectPanel(){
+  const obj = {};
+  fields.forEach(f=>{ obj[f] = document.getElementById(f).value.trim(); });
+  obj._saved = new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
+  return obj;
+}
+function manifestoText(g, d){
+  const members = ['m0','m1','m2','m3','m4'].map(k=>d[k]).filter(Boolean).join(', ');
+  return 'GRUP ' + g + (members ? ' · ' + members : '') + '\n' +
+    '1) Biz, Garanti BBVA liderleri olarak, ' + (d.s1||'____') + ' bırakıyoruz.\n' +
+    '2) Biz, ' + (d.s2||'____') + ' benimsiyoruz.\n' +
+    '3) Biz, başarımızı ' + (d.s3||'____') + ' ile ölçeceğiz.\n' +
+    'Kalibre (45 gün testi): ' + (d.s4||'—');
+}
+
+/* group tabs */
+const tabs = document.querySelectorAll('#grouptabs button');
+tabs.forEach(t=>{
+  t.addEventListener('click', ()=>{
+    tabs.forEach(x=>x.classList.remove('on'));
+    t.classList.add('on');
+    const g = t.dataset.g;
+    if(g === 'S'){
+      document.getElementById('groupPanel').style.display = 'none';
+      document.getElementById('summaryPanel').style.display = 'block';
+      renderSummary();
+    }else{
+      // autosave current group before switching
+      if(currentGroup !== 'S'){
+        const all = loadAll(); all[currentGroup] = Object.assign({}, all[currentGroup], collectPanel());
+      }
+      currentGroup = g;
+      document.getElementById('summaryPanel').style.display = 'none';
+      document.getElementById('groupPanel').style.display = 'block';
+      fillPanel(g);
+    }
+  });
+});
+
+/* save / copy / clear */
+document.getElementById('saveBtn').addEventListener('click', ()=>{
+  const all = loadAll();
+  all[currentGroup] = collectPanel();
+  if(saveAll(all)){
+    document.getElementById('saveStatus').textContent = 'Kaydedildi ✓ ' + all[currentGroup]._saved;
+    showToast('Grup ' + currentGroup + ' manifestosu kaydedildi ✓');
+  }else{
+    showToast('Kaydedilemedi — tarayıcı depolaması kapalı olabilir');
+  }
+});
+document.getElementById('copyManBtn').addEventListener('click', async ()=>{
+  await copyText(manifestoText(currentGroup, collectPanel()));
+  showToast('Manifesto panoya kopyalandı ✓');
+});
+document.getElementById('clearBtn').addEventListener('click', ()=>{
+  if(!confirm('Grup ' + currentGroup + ' girdileri silinsin mi?')) return;
+  fields.forEach(f=>document.getElementById(f).value='');
+  const all = loadAll(); delete all[currentGroup]; saveAll(all);
+  document.getElementById('saveStatus').textContent = '';
+  showToast('Grup ' + currentGroup + ' temizlendi');
+});
+
+/* autosave on input (debounced) */
+let autoTimer;
+fields.forEach(f=>{
+  document.getElementById(f).addEventListener('input', ()=>{
+    clearTimeout(autoTimer);
+    autoTimer = setTimeout(()=>{
+      const all = loadAll(); all[currentGroup] = collectPanel(); saveAll(all);
+      document.getElementById('saveStatus').textContent = 'Otomatik kaydedildi ✓ ' + all[currentGroup]._saved;
+    }, 900);
+  });
+});
+
+/* summary */
+function renderSummary(){
+  const all = loadAll();
+  const host = document.getElementById('sumCards');
+  host.innerHTML = '';
+  ['1','2','3','4'].forEach(g=>{
+    const d = all[g] || {};
+    const members = ['m0','m1','m2','m3','m4'].map(k=>d[k]).filter(Boolean);
+    const has = d.s1 || d.s2 || d.s3;
+    const card = document.createElement('div');
+    card.className = 'sum-card';
+    card.innerHTML =
+      '<h3><span class="badge">GRUP ' + g + '</span>' +
+      (members.length ? '<span class="mem">' + members.join(' · ') + '</span>' : '<span class="mem">Üye girilmedi</span>') + '</h3>' +
+      (has ?
+        '<div class="line">"Biz, Garanti BBVA liderleri olarak, <b>' + (d.s1||'____') + '</b> bırakıyoruz."</div>' +
+        '<div class="line">"Biz, <b>' + (d.s2||'____') + '</b> benimsiyoruz."</div>' +
+        '<div class="line">"Biz, başarımızı <b>' + (d.s3||'____') + '</b> ile ölçeceğiz."</div>' +
+        (d.s4 ? '<div class="line" style="font-family:var(--sans); font-size:13px; color:var(--muted)">Kalibre: ' + d.s4 + '</div>' : '')
+        : '<div class="empty">Henüz manifesto girilmedi.</div>');
+    host.appendChild(card);
+  });
+}
+document.getElementById('copyAllBtn').addEventListener('click', async ()=>{
+  const all = loadAll();
+  const txt = ['1','2','3','4'].map(g=>manifestoText(g, all[g]||{})).join('\n\n');
+  await copyText('GARANTİ BBVA · İNOVASYON MANİFESTOSU · KOHORT ÇIKTISI\n\n' + txt);
+  showToast('Tüm manifestolar kopyalandı ✓');
+});
+
+/* init */
+fillPanel('1');
+</script>
+</body>
+</html>
